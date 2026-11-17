@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mesopotamian Heritage | History and Mythology</title>
+    <style>
+        :root {
+            --bg-color: #fdfbf7;
+            --text-color: #2c221e;
+            --primary-color: #4a2511;
+            --accent-color: #8c3b1e;
+            --focus-color: #005f73;
+            --card-bg: #ffffff;
+            --border-color: #d1c2ab;
+        }
+
+        /* Skip Link for Keyboard Navigation */
+        .skip-link {
+            position: absolute;
+            top: -50px;
+            left: 0;
+            background: var(--accent-color);
+            color: #ffffff;
+            padding: 10px 20px;
+            z-index: 1000;
+            text-decoration: none;
+            font-weight: bold;
+            transition: top 0.2s ease-in-out;
+        }
+
+        .skip-link:focus {
+            top: 0;
+            outline: 3px solid var(--focus-color);
+            outline-offset: 2px;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.7;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Strict Focus Indicators */
+        a:focus, button:focus, input:focus, select:focus, textarea:focus {
+            outline: 3px solid var(--focus-color);
+            outline-offset: 3px;
+        }
+
+        header {
+            background-color: var(--primary-color);
+            color: #ffffff;
+            padding: 3rem 1rem;
+            text-align: center;
+            border-bottom: 5px solid var(--accent-color);
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 0.75rem 2rem;
+            margin-top: 1.5rem;
+        }
+
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1rem;
+            padding: 0.5rem;
+        }
+
+        nav a:hover, nav a:focus {
+            text-decoration: underline;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 2.5rem auto;
+            padding: 0 1rem;
+        }
+
+        section {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 2.5rem;
+            margin-bottom: 2.5rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.03);
+        }
+
+        h1, h2, h3 {
+            color: var(--primary-color);
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 1.5rem;
+        }
+
+        .card {
+            background: #faf8f5;
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .card img.lamassu-photo {
+            object-position: 70% 12%;
+        }
+
+        .card-content {
+            padding: 1.5rem;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 1.2rem;
+            max-width: 600px;
+            margin-top: 1.5rem;
+        }
+
+        label {
+            font-weight: bold;
+            display: flex;
+            flex-direction: column;
+            gap: 0.4rem;
+        }
+
+        input, select, textarea {
+            padding: 0.85rem;
+            font-size: 1rem;
+            border: 1px solid var(--border-color);
+            border-radius: 4px;
+            width: 100%;
+            box-sizing: border-box;
+            background-color: #fff;
+        }
+
+        button[type="submit"] {
+            background-color: var(--accent-color);
+            color: white;
+            padding: 0.85rem 1.5rem;
+            border: none;
+            border-radius: 4px;
+            font-size: 1.05rem;
+            font-weight: bold;
+            cursor: pointer;
+            min-height: 48px; /* Target size compliance */
+        }
+
+        button[type="submit"]:hover, button[type="submit"]:focus {
+            background-color: #6f2b14;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2.5rem;
+            background-color: var(--primary-color);
+            color: white;
+            margin-top: 4rem;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                padding: 2rem 1rem;
+            }
+
+            section {
+                padding: 1.25rem;
+            }
+
+            nav ul {
+                gap: 0.5rem 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Skip Link for Accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header role="banner">
+        <h1>Mesopotamian Heritage Project</h1>
+        <p>Exploring the Cradle of Civilization with Full Accessibility Standards</p>
+        <nav role="navigation" aria-label="Main Navigation">
+            <ul>
+                <li><a href="#civilizations">Civilizations</a></li>
+                <li><a href="#deities">Deities</a></li>
+                <li><a href="#newsletter">Newsletter</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content" role="main" tabindex="-1">
+        <section id="civilizations">
+            <h2>Major Civilizations</h2>
+            <p>Discover the historic societies nestled between the Tigris and Euphrates rivers, complete with visual records and full screen-reader support.</p>
+            
+            <div class="grid">
+                <article class="card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/0/0c/Nasiriyah_banner_Ziggurat_of_Ur.png" alt="The ancient Sumerian Ziggurat of Ur in southern Iraq" width="600" height="180" loading="lazy" decoding="async">
+                    <div class="card-content">
+                        <h3>Sumerians</h3>
+                        <p>The creators of cuneiform writing, monumental architecture, and sophisticated irrigation networks in southern Mesopotamia.</p>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Ishtar_Gate_Babylon_Iraq.jpg" alt="The blue Ishtar Gate at the archaeological site of Babylon, Iraq" width="600" height="180" loading="lazy" decoding="async">
+                    <div class="card-content">
+                        <h3>Babylonians</h3>
+                        <p>Famed for the Code of Hammurabi, advancements in mathematics, astronomy, and the legendary city of Babylon.</p>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img class="lamassu-photo" src="https://upload.wikimedia.org/wikipedia/commons/e/e7/Lamassu_%28Winged_Bull%29_of_Throne_Room_of_Palace_of_Sargon_II%2C_Khorsabad%2C_Assyria_%2828015962290%29.jpg" alt="Assyrian lamassu, a winged bull guardian from the palace of Sargon II at Khorsabad" width="600" height="180" loading="lazy" decoding="async">
+                    <div class="card-content">
+                        <h3>Assyrians</h3>
+                        <p>Renowned for their powerful administrative state, military strategies, and the grand library of Ashurbanipal.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="deities">
+            <h2>Anunnaki Pantheon</h2>
+            <p>The principal deities worshipped across the ancient Mesopotamian religious traditions.</p>
+            <div class="grid">
+                <article class="card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/5/57/God_Ea%2C_also_Enki%2C_holding_a_cup_with_overflowing_water._From_Iraq._Pergamon_Museum.jpg" alt="Ancient relief of Enki, also called Ea, holding flowing water" width="600" height="180" loading="lazy" decoding="async">
+                    <div class="card-content">
+                        <h3>Enki (Ea)</h3>
+                        <p>God of wisdom, freshwater, crafts, and creation.</p>
+                    </div>
+                </article>
+                <article class="card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/b/b9/Terracotta_plaque_showing_the_Goddess_Ishtar_standing_on_a_lion._From_Iraq._18th-17th_century_BCE._Pergamon_Museum.jpg" alt="Ancient terracotta plaque showing Inanna, also called Ishtar, standing on a lion" width="600" height="180" loading="lazy" decoding="async">
+                    <div class="card-content">
+                        <h3>Inanna (Ishtar)</h3>
+                        <p>Queen of Heaven, goddess of love, beauty, and warfare.</p>
+                    </div>
+                </article>
+                <article class="card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/9/99/Tablet_of_Shamash_relief.jpg" alt="Babylonian relief depicting Shamash, the sun god known to Sumerians as Utu" width="600" height="180" loading="lazy" decoding="async">
+                    <div class="card-content">
+                        <h3>Utu (Shamash)</h3>
+                        <p>Sun god associated with justice, truth, and law.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="newsletter">
+            <h2>Join the Research Newsletter</h2>
+            <p>Sign up to receive updates about new archaeological discoveries and historical archives.</p>
+            
+            <form action="#" method="POST" aria-label="Newsletter Subscription Form">
+                <label for="fullName">
+                    Full Name <span aria-hidden="true" style="color: #b00;">*</span>
+                    <input type="text" id="fullName" name="fullName" required aria-required="true" placeholder="Enter your full name">
+                </label>
+
+                <label for="emailAddress">
+                    Email Address <span aria-hidden="true" style="color: #b00;">*</span>
+                    <input type="email" id="emailAddress" name="emailAddress" required aria-required="true" placeholder="name@example.com">
+                </label>
+
+                <label for="researchInterest">
+                    Area of Interest
+                    <select id="researchInterest" name="researchInterest">
+                        <option value="sumer">Sumerian History</option>
+                        <option value="babylon">Babylonian Law</option>
+                        <option value="assyria">Assyrian Empire</option>
+                    </select>
+                </label>
+
+                <button type="submit">Subscribe Now</button>
+            </form>
+        </section>
+    </main>
+
+    <footer role="contentinfo">
+        <p>&copy; 2026 Mesopotamian Heritage Project. Fully optimized for Accessibility, WCAG, and Screen Readers.</p>
+    </footer>
+
+</body>
+</html>
