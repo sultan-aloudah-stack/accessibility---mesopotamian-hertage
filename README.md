@@ -11,3 +11,5 @@ This project combines rich historical content and visual design with full access
 - Skip link for bypassing navigation
 - Accessible form controls and labels
 - Alternative text for all historical images
+- ## Accessibility Comparison
+This project includes both an accessible version (`index.html`) and a non-accessible version (`non-accessible.html`) to demonstrate WCAG standards and highlight accessibility barriers.
